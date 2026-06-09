@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>동호회 관리</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="appShell" class="app-shell">
+    <header id="appHeader" class="app-header hidden">
+      <button class="icon-btn" type="button" data-action="back" aria-label="뒤로">‹</button>
+      <h1 id="screenTitle">동호회 관리</h1>
+      <button class="icon-btn" type="button" data-action="settings" aria-label="설정">⚙</button>
+    </header>
+
+    <section id="loginScreen" class="screen active" aria-labelledby="loginTitle"></section>
+    <section id="signupScreen" class="screen" aria-labelledby="signupTitle"></section>
+    <section id="clubSelectScreen" class="screen" aria-labelledby="clubSelectTitle"></section>
+    <section id="clubDetailScreen" class="screen" aria-labelledby="clubDetailTitle"></section>
+    <section id="homeScreen" class="screen" aria-labelledby="homeTitle"></section>
+    <section id="clubsScreen" class="screen" aria-labelledby="clubsTitle"></section>
+    <section id="scheduleScreen" class="screen" aria-labelledby="scheduleTitle"></section>
+    <section id="scheduleDetailScreen" class="screen" aria-labelledby="scheduleDetailTitle"></section>
+    <section id="prospectsScreen" class="screen" aria-labelledby="prospectsTitle"></section>
+    <section id="prospectDetailScreen" class="screen" aria-labelledby="prospectDetailTitle"></section>
+    <section id="recordDetailScreen" class="screen" aria-labelledby="recordDetailTitle"></section>
+    <section id="prayerScreen" class="screen" aria-labelledby="prayerTitle"></section>
+    <section id="prayerDetailScreen" class="screen" aria-labelledby="prayerDetailTitle"></section>
+    <section id="wordScreen" class="screen" aria-labelledby="wordTitle"></section>
+    <section id="wordDetailScreen" class="screen" aria-labelledby="wordDetailTitle"></section>
+    <section id="statsScreen" class="screen" aria-labelledby="statsTitle"></section>
+    <section id="adminScreen" class="screen" aria-labelledby="adminTitle"></section>
+  </main>
+
+  <nav id="bottomNav" class="bottom-nav hidden" aria-label="하단 메뉴"></nav>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
